@@ -1,0 +1,58 @@
+/* Noto Sans */
+/* @import url('https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap'); */
+/* font-family: "Noto Sans", sans-serif; */
+/* 1rem = 16px */
+/*
+body {
+    font-family: "Noto Sans", sans-serif;
+}
+ 
+h1 {
+    propiedad: valor 
+    color: #0F4C5C;
+    font-size: 2.25rem;
+    font-weight: 600;
+}*/
+
+/* #parrafo-unico {
+   color: gray;
+   font-size: 24px; 
+}
+Lo dejamos reservado para JavaScript, no estilar con ID */
+/* p {
+    color: #9A031E;
+    font-size: 1.125rem;
+}
+.parrafo-alternativo {
+    color: #FB8B24;
+    font-size: 0.875rem;
+} */
+
+
+/* Index Villa Arnika */
+body {
+    background-color: #191919;
+    color:  #BABABA;
+}
+
+/* Estilos NAV */
+.nav-li {
+    list-style: none;
+}
+.nav-li a {
+    text-decoration: none;
+    color: #BABABA;
+}
+
+/* Main */
+h1 {
+    font-size: 4rem;
+}
+p {
+    font-size: 2.25rem;
+}
+
+/* Footer */
+.parrafo-footer {
+    font-size: 1.125rem;
+}
